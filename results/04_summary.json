@@ -1,0 +1,50 @@
+{
+  "model": "RF - ECFP4 + physchem",
+  "n_molecules": 1955,
+  "headline_oof_roc_auc": {
+    "value": 0.9143667947277179,
+    "ci95": [
+      0.8863924238592572,
+      0.9390467824980293
+    ]
+  },
+  "per_split_mean": {
+    "roc_auc": {
+      "cluster (randomised)": 0.8912,
+      "random": 0.9289,
+      "scaffold (deterministic)": 0.9237,
+      "scaffold (randomised)": 0.8997
+    },
+    "at05_balanced_acc": {
+      "cluster (randomised)": 0.7784,
+      "random": 0.8238,
+      "scaffold (deterministic)": 0.8196,
+      "scaffold (randomised)": 0.7617
+    },
+    "atthr_balanced_acc": {
+      "cluster (randomised)": 0.8037,
+      "random": 0.8557,
+      "scaffold (deterministic)": 0.8461,
+      "scaffold (randomised)": 0.8246
+    },
+    "brier_raw": {
+      "cluster (randomised)": 0.1039,
+      "random": 0.0848,
+      "scaffold (deterministic)": 0.09,
+      "scaffold (randomised)": 0.099
+    },
+    "brier_cal": {
+      "cluster (randomised)": 0.0972,
+      "random": 0.0784,
+      "scaffold (deterministic)": 0.0853,
+      "scaffold (randomised)": 0.0939
+    }
+  },
+  "deterministic_split": {
+    "roc_auc": 0.9237235367372354,
+    "roc_auc_ci95": [
+      0.8889244011062665,
+      0.9546149019285822
+    ]
+  }
+}

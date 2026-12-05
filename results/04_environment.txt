@@ -1,0 +1,9 @@
+python 3.11.18 on Windows-10-10.0.26300-SP0
+numpy 2.4.6
+pandas 3.1.2
+scikit-learn 1.9.1
+rdkit 2026.3.1
+matplotlib 3.11.2
+input file: bbbp_standardised.csv, md5 e9009c1fc78dbd9ac0c479313b7bac4e, 1955 molecules
+random state 42, evaluation seeds 100-109, out-of-fold seeds 1000-1004
+final model parameters: {"n_estimators": 300, "max_features": "sqrt", "min_samples_leaf": 2, "class_weight": "balanced_subsample", "random_state": 42}
