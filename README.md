@@ -340,8 +340,8 @@ python -c "import urllib.request; urllib.request.urlretrieve('https://deepchemda
 jupyter lab   # run notebooks 01 to 04 in order, kernel: Python (bbbp-env)
 ```
 
-Run time: notebook 01 takes seconds, notebook 02 a few minutes, notebook 03 roughly 7 to 8 minutes (the nested tuning is
-the slowest part; `N_OUTER_CLUSTER` controls its length), notebook 04 roughly 10 to 15 minutes. Data in `data/raw` and `data/processed` are not tracked in
+Run time: notebook 01 takes seconds, notebook 02 a few minutes, notebook 03 roughly 10 to 15 minutes (the nested tuning is
+the slowest part; `N_OUTER_CLUSTER` controls its length), notebook 04 roughly 7 to 8 minutes. Data in `data/raw` and `data/processed` are not tracked in
 Git. Notebook 01 writes `data/processed/bbbp_clean.csv`, notebook 02 writes `data/processed/bbbp_standardised.csv`, and
 all notebooks write tables to `results/` and figures to `results/figures/`. Notebook 04 also records the package versions,
 the seeds and a hash of the input file in `results/04_environment.txt`; the numbers in this README were produced with
