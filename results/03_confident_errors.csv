@@ -1,21 +1,21 @@
 name,std_smiles,label,proba,nn_sim,kind
 rolitetracycline,CN(C)[C@@H]1C(=O)/C(=C(/O)NCN2CCCC2)C(=O)[C@@]2(O)C(=O)C3=C(O)c4c(O)cccc4[C@@](C)(O)[C@H]3C[C@@H]12,1,0.02496100669522436,0.8630136847496033,false negative
 piperacillin,CCN1CCN(C(=O)N[C@@H](C(=O)N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O)c2ccccc2)C(=O)C1=O,1,0.046042884716700455,0.7042253613471985,false negative
-cloxacillin,Cc1onc(-c2ccccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,1,0.06368950601398987,0.5616438388824463,false negative
+cloxacillin,Cc1onc(-c2ccccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,1,0.06368950601398989,0.5616438388824463,false negative
 Ticarcillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](C(=O)[O-])c3ccsc3)C(=O)N2[C@H]1C(=O)[O-],1,0.0667059993801735,0.5692307949066162,false negative
 cefuroxime,CO/N=C(\C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(COC(N)=O)CS[C@H]12)c1ccco1,1,0.06997624020822256,0.6279069781303406,false negative
 ceftriaxone,CO/N=C(\C(=O)N[C@@H]1C(=O)N2C(C(=O)O)=C(CSc3nc(=O)c(=O)[nH]n3C)CS[C@H]12)c1csc(N)n1,1,0.07355021128941046,0.7126436829566956,false negative
 cefamandole,Cn1nnnc1SCC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)[C@H](O)c3ccccc3)[C@H]2SC1,1,0.08231491536314099,0.7123287916183472,false negative
 Ceftazidime,CC(C)(O/N=C(\C(=O)N[C@@H]1C(=O)N2C(C(=O)[O-])=C(C[n+]3ccccc3)CS[C@H]12)c1csc(N)n1)C(=O)O,1,0.08488129484432588,0.6585366129875183,false negative
 cefotaxime,CO/N=C(\C(=O)N[C@H]1C(=O)N2C(C(=O)[O-])=C(COC(C)=O)CS[C@@H]12)c1csc(N)n1,1,0.11117402247318967,0.6419752836227417,false negative
-cefoperazone,CCN1CCN(C(=O)N[C@@H](C(=O)N[C@@H]2C(=O)N3C(C(=O)O)=C(CSc4nnnn4C)CS[C@H]23)c2ccc(O)cc2)C(=O)C1=O,1,0.11774611448935181,0.6842105388641357,false negative
+cefoperazone,CCN1CCN(C(=O)N[C@@H](C(=O)N[C@@H]2C(=O)N3C(C(=O)O)=C(CSc4nnnn4C)CS[C@H]23)c2ccc(O)cc2)C(=O)C1=O,1,0.11774611448935182,0.6842105388641357,false negative
 Amikacin,NCC[C@H](O)C(=O)N[C@@H]1C[C@H](N)[C@@H](O[C@H]2O[C@H](CN)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@H]1O[C@H]1O[C@H](CO)[C@@H](O)[C@H](N)[C@H]1O,1,0.16127509821676103,0.421875,false negative
 Plicamycin,CO[C@H](C(=O)[C@@H](O)[C@@H](C)O)[C@@H]1Cc2cc3cc(O[C@H]4C[C@@H](O[C@H]5C[C@@H](O)[C@H](O)[C@@H](C)O5)[C@H](O)[C@@H](C)O4)c(C)c(O)c3c(O)c2C(=O)[C@H]1O[C@H]1C[C@@H](O[C@H]2C[C@@H](O[C@H]3C[C@](C)(O)[C@H](O)[C@@H](C)O3)[C@H](O)[C@@H](C)O2)[C@H](O)[C@@H](C)O1,1,0.17455631418471593,0.24786324799060822,false negative
 cefoxitin,CO[C@@]1(NC(=O)Cc2cccs2)C(=O)N2C(C(=O)O)=C(COC(N)=O)CS[C@@H]21,1,0.19254096772574225,0.4333333373069763,false negative
 Teniposide,COc1cc([C@@H]2c3cc4c(cc3[C@@H](OC3OC5COC(c6cccs6)OC5C(O)C3O)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1O,1,0.21369622294304913,0.7530864477157593,false negative
 ademetionine(adenosyl-methionine),C[S+](CC[C@H](N)C(=O)[O-])C[C@H]1O[C@@H](n2cnc3c(N)ncnc32)[C@H](O)[C@@H]1O,1,0.21923738553386415,0.2876712381839752,false negative
 Thiopental,CCCC(C)C1(CC)C(=O)NC(=S)NC1=O,0,0.9297313201494248,0.7333333492279053,false positive
-Dyclonine,CCCCOc1ccc(C(=O)CCN2CCCCC2)cc1,0,0.9277459541977947,0.43103447556495667,false positive
+Dyclonine,CCCCOc1ccc(C(=O)CCN2CCCCC2)cc1,0,0.9277459541977945,0.43103447556495667,false positive
 dicyclomine,CCN(CC)CCOC(=O)C1(C2CCCCC2)CCCCC1,0,0.9259409534432951,0.3469387888908386,false positive
 Efavirenz,O=C1Nc2ccc(Cl)cc2[C@@](C#CC2CC2)(C(F)(F)F)O1,0,0.9098827632585254,0.30909091234207153,false positive
 coumarin,O=c1ccc2ccccc2o1,0,0.9090698821171946,0.3529411852359772,false positive
@@ -27,5 +27,5 @@ phenacetin,CCOc1ccc(NC(C)=O)cc1,0,0.8764337615779533,0.2857142984867096,false po
 Nicotinyl alcohol,OCc1cccnc1,0,0.870378192003868,0.47826087474823,false positive
 Ketorolac,O=C(c1ccccc1)c1ccc2n1CCC2C(=O)O,0,0.8654549946215866,0.3265306055545807,false positive
 clofibric acid,CC(C)(Oc1ccc(Cl)cc1)C(=O)O,0,0.8642542000650157,0.34375,false positive
-Bretyliumtosilate,CC[N+](C)(C)Cc1ccccc1Br,0,0.8640207101021652,0.2222222238779068,false positive
+Bretyliumtosilate,CC[N+](C)(C)Cc1ccccc1Br,0,0.8640207101021651,0.2222222238779068,false positive
 pheniramine,CN(C)CCC(c1ccccc1)c1ccccn1,0,0.8630883271883264,0.41860464215278625,false positive

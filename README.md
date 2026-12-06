@@ -48,8 +48,8 @@ the decision threshold and the quality of the labels change the conclusions.
 - **Cleaning (notebook 01):** 11 invalid SMILES removed; duplicates found on canonical SMILES; 20 rows in groups with
   conflicting labels removed (the true label is unknown); 54 consistent duplicate rows merged. Result: 1,965 molecules.
 - **Standardisation (notebook 02):** reduction to the largest fragment (105 molecules changed), then a second duplicate
-  check (2 conflicting rows and 8 duplicate rows removed). Result: **1,955 molecules, 76.5 % penetrating**, so a model
-  that always predicts "penetrating" reaches an accuracy of 0.765. Charges are not neutralised.
+  check (2 conflicting rows and 8 duplicate rows removed). Result: **1,955 molecules, 76.4 % penetrating**, so a model
+  that always predicts "penetrating" reaches an accuracy of 0.764. Charges are not neutralised.
 - **Features:** seven physicochemical descriptors (molecular weight, logP, TPSA, hydrogen-bond donors and acceptors,
   rotatable bonds, heavy atoms), ECFP4 fingerprint (radius 2, 2048 bits), and both combined.
 - **Splits (80 % train, 20 % test, about 391 test molecules):**
@@ -128,11 +128,12 @@ The difference between random and cluster split is 0.023 for the random forest m
 difference 0.04) and -0.001 for the descriptor logistic regression. The random forest on ECFP4 + descriptors beats the descriptor logistic regression by
 +0.081 (random), +0.075 (scaffold) and +0.057 (cluster), and the descriptor random forest by about +0.04 on all three.
 
-The deterministic scaffold split is not directly comparable with published numbers. A study on J-STAGE reports about 0.73
-ROC-AUC on the original MoleculeNet scaffold split of BBBP
-(https://www.jstage.jst.go.jp/article/jccjie/9/0/9_2023-0017/_html). Because most scaffold groups are singletons, the
-test set of a deterministic scaffold split depends on how ties between equal-sized groups are ordered; here a fixed random
-order is used. This explanation was not tested.
+The deterministic scaffold split is not directly comparable with published numbers. MoleculeNet reports a ROC-AUC of
+about 0.73 for its scaffold split of BBBP [Wu et al. 2018, as quoted in Sakiyama et al. 2023], and a random forest on a
+curated version of the data (1,957 molecules, 8:1:1 split) reaches about 0.77 on the same kind of split (Sakiyama et al.
+2023). Both use different data cleaning, split ratios and tie-breaking than here. Because most scaffold groups are
+singletons, the test set of a deterministic scaffold split depends on how ties between equal-sized groups are ordered;
+here a fixed random order is used. This explanation was not tested.
 
 ![ROC-AUC by split type](results/figures/03_split_difficulty.png)
 
@@ -370,6 +371,8 @@ environment.yml
 - Martins IF, Teixeira AL, Pinheiro L, Falcao AO. A Bayesian approach to in silico blood-brain barrier penetration modeling.
   *J Chem Inf Model* 2012;52(6):1686-1697.
 - Wu Z et al. MoleculeNet: a benchmark for molecular machine learning. *Chem Sci* 2018;9:513-530.
+- Sakiyama H, Motoki R, Okuno T, Liu J-Q. Improvement of blood-brain barrier permeability prediction using cosine
+  similarity. *J Comput Chem Jpn Int Ed* 2023;9:2023-0017. doi:10.2477/jccjie.2023-0017
 - Rogers D, Hahn M. Extended-connectivity fingerprints. *J Chem Inf Model* 2010;50(5):742-754.
 - Bemis GW, Murcko MA. The properties of known drugs. 1. Molecular frameworks. *J Med Chem* 1996;39(15):2887-2893.
 - Butina D. Unsupervised data base clustering based on Daylight's fingerprint and Tanimoto similarity. *J Chem Inf Comput Sci*
